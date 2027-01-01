@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TURK Portfolio - Frame 3 Blog</title>
+  <style>
+    :root {
+      --bg: #0b0d12; --surface: #131722; --ink: #f8fafc; --muted: #94a3b8;
+      --accent: #f97316; --border: rgba(255,255,255,.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #050608; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--bg); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 24px 48px; border-bottom: 1px solid var(--border); }
+    .logo { font-size: 22px; font-weight: 900; letter-spacing: .12em; }
+    .links { display: flex; gap: 28px; font-size: 14px; color: var(--muted); }
+    .links .active { color: var(--ink); font-weight: 700; }
+    .head { padding: 48px 48px 24px; }
+    .head h1 { font-size: 44px; font-weight: 900; }
+    .layout { padding: 0 48px 36px; display: grid; grid-template-columns: 1.25fr .75fr; gap: 24px; }
+    .featured { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; overflow: hidden; }
+    .f-img { height: 220px; background: linear-gradient(135deg, #4338ca, #f97316); display: grid; place-items: center; font-weight: 800; font-size: 18px; }
+    .f-body { padding: 24px; }
+    .cat { font-size: 11px; color: var(--accent); font-weight: 800; text-transform: uppercase; letter-spacing: .1em; }
+    .f-body h2 { font-size: 26px; margin: 8px 0; }
+    .f-body p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .side { display: flex; flex-direction: column; gap: 16px; }
+    .mini { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px; }
+    .mini h3 { font-size: 17px; margin: 6px 0; }
+    .date { font-size: 12px; color: var(--muted); }
+    .newsletter {
+      margin: 0 48px 36px; padding: 26px 32px; border-radius: 20px; background: var(--surface);
+      border: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 20px;
+    }
+    .newsletter input { background: var(--bg); border: 1px solid var(--border); color: var(--ink); padding: 11px 16px; border-radius: 999px; width: 260px; font-size: 13px; }
+    .newsletter button { background: var(--accent); color: #fff; border: none; border-radius: 999px; padding: 11px 20px; font-weight: 700; font-size: 13px; }
+    .footer { margin-top: auto; padding: 24px 48px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-3-turk-blog">
+    <header class="nav">
+      <div class="logo">TURK</div>
+      <nav class="links"><span>About</span><span>Work</span><span class="active">Blog</span><span>Contact</span></nav>
+    </header>
+    <div class="head"><h1>Thoughts on design, process &amp; craft.</h1></div>
+    <div class="layout">
+      <article class="featured">
+        <div class="f-img">FEATURED CASE NOTES</div>
+        <div class="f-body">
+          <span class="cat">Research · Featured</span>
+          <h2>How I run a research sprint in five days</h2>
+          <p>A practical cadence for scoping interviews, synthesizing friction points, and testing clickable prototypes before a single sprint ticket is written.</p>
+        </div>
+      </article>
+      <div class="side">
+        <article class="mini"><span class="cat">Systems</span><h3>Token naming that survives rebrands</h3><span class="date">Dec 12, 2026</span></article>
+        <article class="mini"><span class="cat">Craft</span><h3>Designing calm empty states</h3><span class="date">Nov 28, 2026</span></article>
+        <article class="mini"><span class="cat">Process</span><h3>Async critiques that actually ship</h3><span class="date">Nov 10, 2026</span></article>
+      </div>
+    </div>
+    <div class="newsletter">
+      <div><strong>Get new articles in your inbox</strong><div style="font-size:13px;color:var(--muted);">One note per month. No spam.</div></div>
+      <div style="display:flex;gap:10px;"><input type="email" placeholder="you@studio.com" /><button>Subscribe</button></div>
+    </div>
+    <footer class="footer">
+      <span>© 2027 TURK Studio</span>
+      <span>LinkedIn · Dribbble · Behance · Instagram</span>
+    </footer>
+  </section>
+</body>
+</html>

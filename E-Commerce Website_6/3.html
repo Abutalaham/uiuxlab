@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>forme. - Frame 3 Living Room</title>
+  <style>
+    :root {
+      --navy: #142642;
+      --cream: #f6f2ea;
+      --card: #ffffff;
+      --muted: #5a667a;
+      --border: rgba(20,38,66,.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #0c1524; color: var(--navy); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--cream); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 48px; background: var(--card); border-bottom: 1px solid var(--border); }
+    .logo { font-size: 24px; font-weight: 800; }
+    .links { display: flex; gap: 24px; font-size: 14px; }
+    .subbar { padding: 24px 48px; display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid var(--border); }
+    .crumb { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+    .subbar h1 { font-size: 34px; font-weight: 800; }
+    .count { font-size: 13px; color: var(--muted); margin-left: 10px; }
+    .sort { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 9px 14px; font-size: 13px; }
+    .layout { padding: 28px 48px 48px; display: grid; grid-template-columns: 250px 1fr; gap: 28px; }
+    .sidebar { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 20px; height: fit-content; }
+    .filter-group { margin-bottom: 20px; }
+    .filter-group h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; }
+    .filter-group label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+    .products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .prod { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 16px; }
+    .prod .img { height: 180px; border-radius: 12px; background: #e6dfd2; display: grid; place-items: center; font-weight: 700; margin-bottom: 12px; }
+    .prod h3 { font-size: 16px; }
+    .prod span { font-size: 14px; font-weight: 700; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-3-forme-plp">
+    <header class="nav">
+      <div class="logo">forme.</div>
+      <nav class="links"><span>Home</span><span>Categories</span><strong style="text-decoration:underline;">Living room</strong></nav>
+      <span>🛍️ Bag (2)</span>
+    </header>
+    <div class="subbar">
+      <div>
+        <div class="crumb">Home / Categories / Living room</div>
+        <h1>Living room <span class="count">6 items</span></h1>
+      </div>
+      <div class="sort">Sort: Featured ▾</div>
+    </div>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="filter-group">
+          <h2>Type</h2>
+          <label><input type="checkbox" checked /> Lounge Chairs</label>
+          <label><input type="checkbox" /> Sofas</label>
+          <label><input type="checkbox" /> Coffee Tables</label>
+        </div>
+        <div class="filter-group">
+          <h2>Price Range</h2>
+          <label><input type="checkbox" /> Under $500</label>
+          <label><input type="checkbox" checked /> $500 – $1,200</label>
+        </div>
+        <div class="filter-group" style="margin-bottom:0;">
+          <h2>Material</h2>
+          <label><input type="checkbox" checked /> Bouclé &amp; Linen</label>
+          <label><input type="checkbox" /> Solid Oak</label>
+        </div>
+      </aside>
+      <div class="products" id="prod-grid"></div>
+    </div>
+  </section>
+  <script>
+    const items = [
+      ["Arc lounge chair", "$542"],
+      ["Nordic 3-seat sofa", "$1,480"],
+      ["Plinth oak table", "$490"],
+      ["Atelier daybed", "$1,120"],
+      ["Saddle pouf", "$260"],
+      ["Low media console", "$890"]
+    ];
+    document.getElementById("prod-grid").innerHTML = items.map(([n, p]) => `
+      <article class="prod"><div class="img">${n.toUpperCase()}</div><h3>${n}</h3><span>${p}</span></article>
+    `).join("");
+  </script>
+</body>
+</html>

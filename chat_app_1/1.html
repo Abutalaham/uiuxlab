@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frame 1 - Chats Screen</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f3f4f6;
+      --ink: #0f172a;
+      --muted: #64748b;
+      --accent: #16a34a;
+      --accent-soft: #dcfce7;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #0b1120; display: grid; place-items: center; min-height: 100vh; padding: 24px; }
+    .frame {
+      width: 390px; height: 844px; background: var(--bg); color: var(--ink);
+      border-radius: 36px; overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: 0 24px 60px rgba(0,0,0,.45);
+    }
+    .status { display: flex; justify-content: space-between; padding: 14px 24px 8px; font-size: 13px; font-weight: 600; }
+    .header { display: flex; align-items: center; justify-content: space-between; padding: 8px 20px 12px; }
+    .brand-sub { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+    .title { font-size: 28px; font-weight: 800; }
+    .icon-btn {
+      width: 38px; height: 38px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface); display: grid; place-items: center; font-size: 16px; cursor: pointer;
+    }
+    .search-wrap { padding: 0 20px 10px; }
+    .search { background: var(--surface); border-radius: 14px; padding: 10px 14px; color: var(--muted); font-size: 14px; }
+    .filters { display: flex; gap: 8px; padding: 0 20px 12px; overflow-x: auto; }
+    .chip {
+      padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      background: var(--surface); color: var(--muted); white-space: nowrap;
+    }
+    .chip.active { background: var(--accent-soft); color: var(--accent); }
+    .list { flex: 1; overflow-y: auto; padding: 0 12px; }
+    .row {
+      display: flex; align-items: center; gap: 12px; padding: 11px 8px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .avatar {
+      width: 48px; height: 48px; border-radius: 999px; background: #e2e8f0;
+      display: grid; place-items: center; font-weight: 700; color: #1e293b; flex-shrink: 0;
+    }
+    .meta { flex: 1; min-width: 0; }
+    .top { display: flex; justify-content: space-between; margin-bottom: 3px; }
+    .name { font-weight: 700; font-size: 15px; }
+    .time { font-size: 12px; color: var(--muted); }
+    .time.unread { color: var(--accent); font-weight: 700; }
+    .bottom { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .preview { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .badge {
+      background: var(--accent); color: #fff; font-size: 11px; font-weight: 700;
+      min-width: 20px; height: 20px; border-radius: 999px; display: grid; place-items: center; padding: 0 6px;
+    }
+    .nav {
+      display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--border);
+      padding: 10px 8px 22px; background: var(--bg);
+    }
+    .nav-item { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; color: var(--muted); font-weight: 600; }
+    .nav-item.active { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-1-chats">
+    <div class="status"><span>10:20</span><span>5G 100%</span></div>
+    <header class="header">
+      <div>
+        <div class="brand-sub">WhatsApp</div>
+        <h1 class="title">Chats</h1>
+      </div>
+      <button class="icon-btn" aria-label="New chat">+</button>
+    </header>
+    <div class="search-wrap"><div class="search">Search chats or contacts...</div></div>
+    <div class="filters">
+      <span class="chip active">All</span>
+      <span class="chip">Unread</span>
+      <span class="chip">Favorites</span>
+      <span class="chip">Groups</span>
+    </div>
+    <div class="list" id="chat-list"></div>
+    <nav class="nav">
+      <div class="nav-item active"><span>💬</span><span>Chats</span></div>
+      <div class="nav-item"><span>◌</span><span>Updates</span></div>
+      <div class="nav-item"><span>📞</span><span>Calls</span></div>
+      <div class="nav-item"><span>⚙️</span><span>Settings</span></div>
+    </nav>
+  </section>
+  <script>
+    const chats = [
+      { initials: "WH", name: "Weekend Homiess :)", msg: "Maya: Trail map is pinned", time: "10:18", unread: 3 },
+      { initials: "NM", name: "Nimmi !!", msg: "Coffee and a long-overdue catch-up?", time: "10:20", unread: 2 },
+      { initials: "AV", name: "Avani", msg: "Sent the Figma component link", time: "09:42", unread: 0 },
+      { initials: "DC", name: "Design circle", msg: "Harsha: Review slides at 5 PM", time: "Yesterday", unread: 5 },
+      { initials: "SH", name: "Sahana", msg: "See you at studio!", time: "Yesterday", unread: 0 },
+      { initials: "DD", name: "Dad", msg: "Reached safely?", time: "Mon", unread: 0 },
+      { initials: "SH", name: "Sunday hikes", msg: "6 members going", time: "Sun", unread: 0 }
+    ];
+    document.getElementById("chat-list").innerHTML = chats.map(c => `
+      <div class="row">
+        <div class="avatar">${c.initials}</div>
+        <div class="meta">
+          <div class="top"><span class="name">${c.name}</span><span class="time ${c.unread ? 'unread' : ''}">${c.time}</span></div>
+          <div class="bottom"><span class="preview">${c.msg}</span>${c.unread ? `<span class="badge">${c.unread}</span>` : ''}</div>
+        </div>
+      </div>
+    `).join("");
+  </script>
+</body>
+</html>

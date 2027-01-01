@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderlust - Frame 3 Testimonials</title>
+  <style>
+    :root {
+      --cream: #f5efe4;
+      --green: #1f3a2d;
+      --brown: #5c4033;
+      --ink: #1d241f;
+      --muted: #5d645e;
+      --border: rgba(31,58,45,.16);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #141b17; font-family: Inter, system-ui, -apple-system, sans-serif; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--cream); border: 1px solid var(--border); padding-bottom: 48px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 24px 48px; border-bottom: 1px solid var(--border); }
+    .logo { font-family: Georgia, serif; font-size: 24px; color: var(--green); font-weight: 700; }
+    .links { display: flex; gap: 28px; font-size: 14px; color: var(--green); }
+    .head { padding: 48px 48px 24px; }
+    .head h1 { font-family: Georgia, serif; font-size: 46px; color: var(--green); }
+    .cards { padding: 0 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .quote-card { background: #fff; border: 1px solid var(--border); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 18px; }
+    .stars { color: var(--brown); font-size: 14px; letter-spacing: 2px; }
+    blockquote { font-family: Georgia, serif; font-size: 18px; line-height: 1.55; color: var(--green); }
+    .author { margin-top: auto; font-size: 13px; color: var(--muted); }
+    .author strong { display: block; color: var(--ink); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-3-wanderlust-testimonials">
+    <header class="nav">
+      <div class="logo">+ Wanderlust</div>
+      <nav class="links"><span>Home</span><span>Activities</span><span style="font-weight:700;text-decoration:underline;">Testimonials</span><span>Gallery</span></nav>
+    </header>
+    <div class="head"><h1>What travelers remember</h1></div>
+    <div class="cards">
+      <article class="quote-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"We loved the palaces, but our favorite afternoon was the one we spent on a terrace in Udaipur, watching the light change over the lake."</blockquote>
+        <div class="author"><strong>Meera &amp; Dev</strong>Udaipur · 5-day heritage stay</div>
+      </article>
+      <article class="quote-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"We still make the bajra roti we learned to roll in Jaipur. The whole day felt like lunch with friends."</blockquote>
+        <div class="author"><strong>Hannah K.</strong>Jaipur · Culinary immersion</div>
+      </article>
+      <article class="quote-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Our guide found a trail we could all manage. We stopped for tea on a ridge above the Indus and stayed far longer than planned."</blockquote>
+        <div class="author"><strong>Arjun &amp; Priya</strong>Leh · High-altitude trek</div>
+      </article>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fieldnotes Academy - Frame 3 Programs</title>
+  <style>
+    :root { --bg: #faf9f5; --ink: #161817; --muted: #5a605d; --dark: #141917; --border: rgba(22,24,23,.12); }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #0d100f; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--bg); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 48px; border-bottom: 1px solid var(--border); }
+    .logo { font-size: 20px; font-weight: 800; }
+    .head { padding: 48px 48px 24px; }
+    .head h1 { font-size: 46px; font-weight: 800; }
+    .head p { color: var(--muted); margin-top: 8px; max-width: 560px; }
+    .grid { padding: 0 48px 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .prog { border-radius: 22px; padding: 28px; border: 1px solid var(--border); display: flex; flex-direction: column; gap: 12px; }
+    .prog.design { background: #e8f1eb; }
+    .prog.data { background: #e9eef8; }
+    .prog.code { background: #f7efe2; }
+    .dur { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+    .prog h2 { font-size: 24px; }
+    .prog p { font-size: 14px; color: var(--muted); line-height: 1.55; }
+    .prog button { margin-top: auto; width: fit-content; background: #fff; color: var(--ink); border: 1px solid var(--border); border-radius: 999px; padding: 10px 16px; font-weight: 600; font-size: 13px; }
+    .banner { margin: 0 48px 44px; background: var(--dark); color: #fff; border-radius: 22px; padding: 30px 40px; display: flex; justify-content: space-between; align-items: center; }
+    .btn-light { background: #fff; color: var(--dark); border: none; border-radius: 999px; padding: 12px 22px; font-weight: 700; font-size: 13px; }
+    .footer { margin-top: auto; background: var(--dark); color: #e5e7eb; padding: 28px 48px; display: flex; justify-content: space-between; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-3-fieldnotes-programs">
+    <header class="nav"><div class="logo">fieldnotes.</div><span style="font-size:14px;color:var(--muted);">About · Programs · Instructors · Pricing</span></header>
+    <div class="head">
+      <h1>Pick a thing to make.</h1>
+      <p>Three focused tracks combining studio fundamentals with portfolio-grade outcomes.</p>
+    </div>
+    <div class="grid">
+      <article class="prog design"><span class="dur">6 weeks · Studio</span><h2>✦ Design</h2><p>Wireframes, component tokens, and interactive prototypes for real products.</p><button>See what you'll make</button></article>
+      <article class="prog data"><span class="dur">6 weeks · Analytics</span><h2>◈ Data</h2><p>Clean messy tables, build dashboards, and present clear recommendations.</p><button>See what you'll make</button></article>
+      <article class="prog code"><span class="dur">8 weeks · Engineering</span><h2>⌘ Code</h2><p>Ship responsive frontends, APIs, and automated test suites.</p><button>See what you'll make</button></article>
+    </div>
+    <div class="banner">
+      <div><strong style="font-size:20px;">Need a custom brief for your team?</strong><p style="font-size:13px;color:#cbd5e1;margin-top:4px;">Compare one-time studio tiers and mentor support.</p></div>
+      <button class="btn-light">Compare plans</button>
+    </div>
+    <footer class="footer"><strong>fieldnotes.</strong><span>hello@fieldnotes.academy · © 2027</span></footer>
+  </section>
+</body>
+</html>

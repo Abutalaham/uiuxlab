@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Enfield - Frame 2 The Lineup</title>
+  <style>
+    :root {
+      --bg: #141413;
+      --surface: #1f1f1d;
+      --cream: #efe8d8;
+      --ink: #ffffff;
+      --muted: #b8b2a6;
+      --red: #c8232c;
+      --border: rgba(239,232,216,.16);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #0a0a09; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--bg); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 48px; border-bottom: 1px solid var(--border); }
+    .brand strong { font-size: 20px; letter-spacing: .16em; color: var(--cream); }
+    .links { display: flex; gap: 28px; font-size: 14px; color: var(--cream); }
+    .head { padding: 48px 48px 24px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
+    .head h1 { font-size: 46px; font-weight: 900; color: var(--cream); }
+    .head p { color: var(--muted); max-width: 520px; margin-top: 8px; }
+    .btn-red { background: var(--red); color: #fff; border: none; padding: 13px 22px; font-weight: 800; text-transform: uppercase; font-size: 12px; letter-spacing: .08em; }
+    .grid { padding: 24px 48px 48px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .bike { background: var(--surface); border: 1px solid var(--border); padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+    .thumb { height: 150px; background: #151514; border: 1px solid var(--border); display: grid; place-items: center; color: var(--muted); font-weight: 700; }
+    .bike h2 { font-size: 24px; color: var(--cream); }
+    .bike p { font-size: 14px; color: var(--muted); line-height: 1.5; }
+    .footer { margin-top: auto; padding: 28px 48px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; color: var(--cream); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-2-re-lineup">
+    <header class="nav">
+      <div class="brand"><strong>ROYAL ENFIELD</strong></div>
+      <nav class="links"><span>Home</span><span style="color:var(--red);font-weight:700;">Lineup</span><span>Details</span><span>Compare</span></nav>
+    </header>
+    <div class="head">
+      <div>
+        <h1>THE LINEUP</h1>
+        <p>Explore our complete range from nimble 350cc city classics to parallel-twin tourers.</p>
+      </div>
+      <button class="btn-red">Compare Bikes</button>
+    </div>
+    <div class="grid" id="lineup-grid"></div>
+    <footer class="footer"><strong>ROYAL ENFIELD</strong><span>Pure Motorcycling</span></footer>
+  </section>
+  <script>
+    const bikes = [
+      ["Classic 350", "349cc single · Timeless postwar proportions for daily streets."],
+      ["Himalayan 450", "452cc liquid-cooled · Sherpa-tuned for mixed terrain."],
+      ["Super Meteor 650", "648cc twin · Relaxed forward controls for open highways."],
+      ["GT 750", "Cafe-inspired silhouette · Sharper stance and spirited poise."],
+      ["Interceptor 650", "648cc parallel twin · Balanced roadster for all-day riding."],
+      ["Hunter 350", "349cc compact frame · Agile urban commuter with attitude."]
+    ];
+    document.getElementById("lineup-grid").innerHTML = bikes.map(([name, desc]) => `
+      <article class="bike">
+        <div class="thumb">${name.toUpperCase()} IMAGE</div>
+        <h2>${name}</h2>
+        <p>${desc}</p>
+      </article>
+    `).join("");
+  </script>
+</body>
+</html>

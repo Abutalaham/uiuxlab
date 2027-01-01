@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduPulse - Frame 1 Overview</title>
+  <style>
+    :root {
+      --sidebar: #0f172a;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #64748b;
+      --accent: #3b82f6;
+      --warn: #ef4444;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #090d16; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; display: grid; grid-template-columns: 240px 1fr; background: var(--bg); overflow: hidden; }
+    .aside { background: var(--sidebar); color: #cbd5e1; padding: 28px 20px; display: flex; flex-direction: column; gap: 28px; }
+    .logo { color: #fff; font-size: 20px; font-weight: 800; letter-spacing: .04em; }
+    .nav { display: flex; flex-direction: column; gap: 8px; }
+    .nav-item { padding: 11px 14px; border-radius: 10px; font-size: 14px; font-weight: 600; }
+    .nav-item.active { background: var(--accent); color: #fff; }
+    .main { padding: 28px 32px; display: flex; flex-direction: column; gap: 20px; }
+    .top { display: flex; justify-content: space-between; align-items: center; }
+    .top h1 { font-size: 26px; font-weight: 800; }
+    .select { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 9px 14px; font-size: 13px; font-weight: 600; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .kpi span { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .kpi strong { display: block; font-size: 28px; font-weight: 900; margin-top: 6px; }
+    .charts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+    .card h2 { font-size: 15px; font-weight: 700; margin-bottom: 14px; }
+    .bars { display: flex; align-items: flex-end; gap: 10px; height: 120px; }
+    .bar { flex: 1; background: #93c5fd; border-radius: 6px 6px 0 0; }
+    .bar.hi { background: var(--accent); }
+    .bottom { display: grid; grid-template-columns: 1.4fr .6fr; gap: 16px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-size: 11px; text-transform: uppercase; }
+    .alert { background: #fef2f2; border: 1px solid #fecaca; border-radius: 14px; padding: 16px; }
+    .alert h3 { color: var(--warn); font-size: 14px; margin-bottom: 6px; }
+    .alert p { font-size: 13px; color: #7f1d1d; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-1-edupulse-overview">
+    <aside class="aside">
+      <div class="logo">EduPulse</div>
+      <nav class="nav">
+        <div class="nav-item active">Overview</div>
+        <div class="nav-item">Performance</div>
+        <div class="nav-item">Attendance</div>
+        <div class="nav-item">Students</div>
+      </nav>
+    </aside>
+    <main class="main">
+      <header class="top">
+        <h1>Overview Dashboard</h1>
+        <div class="select">Term: Fall 2026–27 ▾</div>
+      </header>
+      <section class="kpis">
+        <div class="kpi"><span>Total Students</span><strong>1,248</strong></div>
+        <div class="kpi"><span>Average Score</span><strong>78.4%</strong></div>
+        <div class="kpi"><span>Attendance Rate</span><strong>93.1%</strong></div>
+        <div class="kpi"><span>Pass Rate</span><strong>91%</strong></div>
+      </section>
+      <section class="charts">
+        <div class="card">
+          <h2>Average Score Trend</h2>
+          <div class="bars"><div class="bar" style="height:55%"></div><div class="bar" style="height:64%"></div><div class="bar" style="height:70%"></div><div class="bar hi" style="height:82%"></div><div class="bar hi" style="height:88%"></div></div>
+        </div>
+        <div class="card">
+          <h2>Grade Distribution</h2>
+          <div class="bars"><div class="bar" style="height:40%"></div><div class="bar hi" style="height:90%"></div><div class="bar" style="height:68%"></div><div class="bar" style="height:30%"></div></div>
+        </div>
+        <div class="card">
+          <h2>Subject-Wise Performance</h2>
+          <div class="bars"><div class="bar hi" style="height:85%"></div><div class="bar" style="height:72%"></div><div class="bar hi" style="height:80%"></div><div class="bar" style="height:67%"></div></div>
+        </div>
+      </section>
+      <section class="bottom">
+        <div class="card">
+          <h2>Top Performers</h2>
+          <table>
+            <thead><tr><th>Student</th><th>Grade</th><th>Avg Score</th></tr></thead>
+            <tbody>
+              <tr><td>Ananya Rao</td><td>10-A</td><td>96.4%</td></tr>
+              <tr><td>Rohan Kulkarni</td><td>10-B</td><td>94.8%</td></tr>
+              <tr><td>Meera Nair</td><td>9-A</td><td>93.2%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card">
+          <h2>Risk Notifications</h2>
+          <div class="alert">
+            <h3>38 At-Risk Students</h3>
+            <p>Attendance below 75% or recent assessment drop in Grade 9 &amp; 10 cohorts.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </section>
+</body>
+</html>

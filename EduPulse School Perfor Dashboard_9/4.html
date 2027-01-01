@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduPulse - Frame 4 Students</title>
+  <style>
+    :root { --sidebar: #0f172a; --bg: #f1f5f9; --card: #ffffff; --ink: #0f172a; --muted: #64748b; --accent: #3b82f6; --border: #e2e8f0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #090d16; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; display: grid; grid-template-columns: 240px 1fr; background: var(--bg); overflow: hidden; }
+    .aside { background: var(--sidebar); color: #cbd5e1; padding: 28px 20px; display: flex; flex-direction: column; gap: 28px; }
+    .logo { color: #fff; font-size: 20px; font-weight: 800; }
+    .nav { display: flex; flex-direction: column; gap: 8px; }
+    .nav-item { padding: 11px 14px; border-radius: 10px; font-size: 14px; font-weight: 600; }
+    .nav-item.active { background: var(--accent); color: #fff; }
+    .main { padding: 28px 32px; display: flex; flex-direction: column; gap: 20px; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .top h1 { font-size: 26px; font-weight: 800; }
+    .controls { display: flex; gap: 10px; }
+    .input, .select { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 9px 14px; font-size: 13px; }
+    .split { display: grid; grid-template-columns: 1.35fr .65fr; gap: 18px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-size: 11px; text-transform: uppercase; }
+    .tag { padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; background: #dcfce7; color: #166534; }
+    .tag.risk { background: #fee2e2; color: #991b1b; }
+    .panel h2 { font-size: 20px; font-weight: 800; }
+    .sub { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .stat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+    .mini { background: var(--bg); border-radius: 12px; padding: 12px; }
+    .mini strong { display: block; font-size: 20px; }
+    .mini span { font-size: 11px; color: var(--muted); }
+    .subj { display: flex; justify-content: space-between; font-size: 13px; padding: 8px 0; border-bottom: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-4-edupulse-students">
+    <aside class="aside">
+      <div class="logo">EduPulse</div>
+      <nav class="nav">
+        <div class="nav-item">Overview</div>
+        <div class="nav-item">Performance</div>
+        <div class="nav-item">Attendance</div>
+        <div class="nav-item active">Students</div>
+      </nav>
+    </aside>
+    <main class="main">
+      <header class="top">
+        <h1>Students Directory</h1>
+        <div class="controls">
+          <input class="input" type="text" placeholder="Search student name..." />
+          <div class="select">Grade: All ▾</div>
+          <div class="select">Status: All ▾</div>
+        </div>
+      </header>
+      <section class="split">
+        <div class="card">
+          <table>
+            <thead><tr><th>Name</th><th>Grade</th><th>Avg Score</th><th>Attendance</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Ananya Rao</td><td>10-A</td><td>96.4%</td><td>98%</td><td><span class="tag">On Track</span></td></tr>
+              <tr><td>Rohan Kulkarni</td><td>10-B</td><td>94.8%</td><td>95%</td><td><span class="tag">On Track</span></td></tr>
+              <tr><td>Kiran Deshmukh</td><td>9-C</td><td>61.2%</td><td>68%</td><td><span class="tag risk">At Risk</span></td></tr>
+              <tr><td>Meera Nair</td><td>9-A</td><td>93.2%</td><td>96%</td><td><span class="tag">On Track</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="card panel">
+          <h2>Ananya Rao</h2>
+          <div class="sub">Grade 10-A · Roll #14</div>
+          <div class="stat-row">
+            <div class="mini"><span>Avg Score</span><strong>96.4%</strong></div>
+            <div class="mini"><span>Attendance</span><strong>98%</strong></div>
+          </div>
+          <div style="font-size:12px;font-weight:700;color:var(--muted);margin-bottom:6px;">SUBJECT SCORES</div>
+          <div class="subj"><span>Mathematics</span><strong>98%</strong></div>
+          <div class="subj"><span>Computer Science</span><strong>99%</strong></div>
+          <div class="subj"><span>Physics</span><strong>94%</strong></div>
+          <div class="subj"><span>English</span><strong>95%</strong></div>
+        </aside>
+      </section>
+    </main>
+  </section>
+</body>
+</html>

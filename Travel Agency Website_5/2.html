@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderlust - Frame 2 Activities</title>
+  <style>
+    :root {
+      --cream: #f5efe4;
+      --green: #1f3a2d;
+      --brown: #5c4033;
+      --ink: #1d241f;
+      --muted: #5d645e;
+      --border: rgba(31,58,45,.16);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #141b17; font-family: Inter, system-ui, -apple-system, sans-serif; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--cream); border: 1px solid var(--border); padding-bottom: 48px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 24px 48px; border-bottom: 1px solid var(--border); }
+    .logo { font-family: Georgia, serif; font-size: 24px; color: var(--green); font-weight: 700; }
+    .links { display: flex; gap: 28px; font-size: 14px; color: var(--green); }
+    .head { padding: 48px 48px 24px; }
+    .head h1 { font-family: Georgia, serif; font-size: 46px; color: var(--green); }
+    .head p { color: var(--muted); margin-top: 8px; }
+    .grid { padding: 0 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; }
+    .img { height: 200px; background: linear-gradient(135deg, var(--brown), var(--green)); display: grid; place-items: center; color: var(--cream); font-family: Georgia, serif; font-size: 18px; }
+    .body { padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .meta { font-size: 12px; color: var(--brown); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+    .body h2 { font-family: Georgia, serif; font-size: 22px; color: var(--green); }
+    .body p { font-size: 14px; color: var(--muted); line-height: 1.5; }
+    .foot { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; font-size: 14px; font-weight: 700; color: var(--green); }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-2-wanderlust-activities">
+    <header class="nav">
+      <div class="logo">+ Wanderlust</div>
+      <nav class="links"><span>Home</span><span style="font-weight:700;text-decoration:underline;">Activities</span><span>Testimonials</span><span>Gallery</span></nav>
+    </header>
+    <div class="head">
+      <h1>Things to do in India</h1>
+      <p>Curated workshops, waterways, and high-altitude walks led by specialists.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="img">Jaipur Kitchen</div>
+        <div class="body">
+          <div class="meta">Half day · Culinary</div>
+          <h2>Cooking in Jaipur</h2>
+          <p>Spice market walk followed by heirloom bajra roti and masala preparations.</p>
+          <div class="foot"><span>$65 / guest</span><span>Explore →</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="img">Alleppey Canals</div>
+        <div class="body">
+          <div class="meta">Overnight · Waterways</div>
+          <h2>Kerala by houseboat</h2>
+          <p>Drift past coconut groves and village docks on a restored wooden kettuvallam.</p>
+          <div class="foot"><span>$210 / guest</span><span>Explore →</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="img">Ladakh Ridge</div>
+        <div class="body">
+          <div class="meta">3 days · Trekking</div>
+          <h2>Hiking near Leh</h2>
+          <p>Acclimatized monastery trails with homestay dinners and starry skies.</p>
+          <div class="foot"><span>$340 / guest</span><span>Explore →</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+</body>
+</html>

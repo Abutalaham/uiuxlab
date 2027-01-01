@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Enfield - Frame 4 Compare the Range</title>
+  <style>
+    :root {
+      --bg: #141413;
+      --surface: #1f1f1d;
+      --cream: #efe8d8;
+      --ink: #ffffff;
+      --muted: #b8b2a6;
+      --red: #c8232c;
+      --border: rgba(239,232,216,.16);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #0a0a09; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--bg); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 48px; border-bottom: 1px solid var(--border); }
+    .links { display: flex; gap: 28px; font-size: 14px; color: var(--cream); }
+    .head { padding: 48px 48px 20px; }
+    .eyebrow { font-size: 12px; color: var(--red); font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .head h1 { font-size: 44px; font-weight: 900; color: var(--cream); margin-top: 6px; }
+    .head p { color: var(--muted); margin-top: 8px; max-width: 600px; }
+    .table-wrap { padding: 16px 48px 36px; }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); }
+    th, td { padding: 16px 20px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
+    th { color: var(--cream); background: #191917; font-size: 12px; text-transform: uppercase; letter-spacing: .1em; }
+    td { color: var(--muted); }
+    td:first-child { color: var(--ink); font-weight: 700; }
+    .actions { padding: 0 48px 48px; }
+    .btn-red { background: var(--red); color: #fff; border: none; padding: 14px 24px; font-weight: 800; text-transform: uppercase; font-size: 12px; letter-spacing: .08em; }
+    .footer { margin-top: auto; padding: 24px 48px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; color: var(--cream); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-4-re-compare">
+    <header class="nav">
+      <strong style="letter-spacing:.16em;color:var(--cream);">ROYAL ENFIELD</strong>
+      <nav class="links"><span>Home</span><span>Lineup</span><span>Details</span><span style="color:var(--red);font-weight:700;">Compare</span></nav>
+    </header>
+    <div class="head">
+      <div class="eyebrow">At a Glance</div>
+      <h1>COMPARE THE RANGE</h1>
+      <p>Side-by-side riding styles, capacities, and engine architectures across the lineup.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Motorcycle</th><th>Riding Style</th><th>Capacity</th><th>Engine Type</th></tr>
+        </thead>
+        <tbody id="cmp-body"></tbody>
+      </table>
+    </div>
+    <div class="actions"><button class="btn-red">Back to the Lineup</button></div>
+    <footer class="footer"><strong>ROYAL ENFIELD</strong><span>Pure Motorcycling</span></footer>
+  </section>
+  <script>
+    const rows = [
+      ["Classic 350", "Heritage Roadster", "349 cc", "Air-oil cooled single"],
+      ["Himalayan 450", "Adventure Tourer", "452 cc", "Liquid-cooled single"],
+      ["Super Meteor 650", "Highway Cruiser", "648 cc", "Air-oil cooled parallel twin"],
+      ["GT 750", "Cafe Roadster", "749 cc", "Twin-cylinder performance"],
+      ["Interceptor 650", "Modern Classic", "648 cc", "Air-oil cooled parallel twin"],
+      ["Hunter 350", "Urban Roadster", "349 cc", "Air-oil cooled single"]
+    ];
+    document.getElementById("cmp-body").innerHTML = rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("");
+  </script>
+</body>
+</html>

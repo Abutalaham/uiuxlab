@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduPulse - Frame 3 Attendance</title>
+  <style>
+    :root { --sidebar: #0f172a; --bg: #f1f5f9; --card: #ffffff; --ink: #0f172a; --muted: #64748b; --accent: #3b82f6; --border: #e2e8f0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #090d16; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; display: grid; grid-template-columns: 240px 1fr; background: var(--bg); overflow: hidden; }
+    .aside { background: var(--sidebar); color: #cbd5e1; padding: 28px 20px; display: flex; flex-direction: column; gap: 28px; }
+    .logo { color: #fff; font-size: 20px; font-weight: 800; }
+    .nav { display: flex; flex-direction: column; gap: 8px; }
+    .nav-item { padding: 11px 14px; border-radius: 10px; font-size: 14px; font-weight: 600; }
+    .nav-item.active { background: var(--accent); color: #fff; }
+    .main { padding: 28px 32px; display: flex; flex-direction: column; gap: 20px; }
+    .main h1 { font-size: 26px; font-weight: 800; }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .kpi span { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .kpi strong { display: block; font-size: 28px; font-weight: 900; margin-top: 6px; }
+    .mid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+    .card h2 { font-size: 15px; font-weight: 700; margin-bottom: 12px; }
+    .heatmap { display: grid; grid-template-columns: repeat(14, 1fr); gap: 6px; }
+    .cell { height: 26px; border-radius: 5px; background: #dbeafe; }
+    .cell.m { background: #60a5fa; }
+    .cell.h { background: #1d4ed8; }
+    .cell.l { background: #fca5a5; }
+    .watch li { list-style: none; padding: 9px 0; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; font-size: 13px; }
+    .bot { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .bars { display: flex; align-items: flex-end; gap: 12px; height: 130px; }
+    .bar { flex: 1; background: #3b82f6; border-radius: 6px 6px 0 0; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-3-edupulse-attendance">
+    <aside class="aside">
+      <div class="logo">EduPulse</div>
+      <nav class="nav">
+        <div class="nav-item">Overview</div>
+        <div class="nav-item">Performance</div>
+        <div class="nav-item active">Attendance</div>
+        <div class="nav-item">Students</div>
+      </nav>
+    </aside>
+    <main class="main">
+      <h1>Attendance Dashboard</h1>
+      <section class="kpis">
+        <div class="kpi"><span>Attendance Rate</span><strong>93.1%</strong></div>
+        <div class="kpi"><span>Students Present</span><strong>1,162</strong></div>
+        <div class="kpi"><span>Late Arrivals</span><strong>47</strong></div>
+        <div class="kpi"><span>Chronic Absentees</span><strong>38</strong></div>
+      </section>
+      <section class="mid">
+        <div class="card">
+          <h2>Daily Attendance Heatmap</h2>
+          <div class="heatmap" id="hm"></div>
+        </div>
+        <div class="card">
+          <h2>Attendance Watchlist</h2>
+          <ul class="watch">
+            <li><span>Kiran Deshmukh (9-C)</span><strong>68%</strong></li>
+            <li><span>Farah Khan (10-B)</span><strong>71%</strong></li>
+            <li><span>Vikram Joshi (8-A)</span><strong>73%</strong></li>
+          </ul>
+        </div>
+      </section>
+      <section class="bot">
+        <div class="card">
+          <h2>Weekly Attendance Line</h2>
+          <svg viewBox="0 0 400 130" style="width:100%;height:130px;">
+            <polyline fill="none" stroke="#16a34a" stroke-width="3" points="20,90 100,60 180,72 260,40 340,34" />
+          </svg>
+        </div>
+        <div class="card">
+          <h2>Grade-Wise Attendance</h2>
+          <div class="bars"><div class="bar" style="height:88%"></div><div class="bar" style="height:93%"></div><div class="bar" style="height:82%"></div><div class="bar" style="height:90%"></div></div>
+        </div>
+      </section>
+    </main>
+  </section>
+  <script>
+    const pattern = ["h","h","m","h","l","h","h","m","h","h","h","m","l","h","h","h","h","m","h","h","h","h","m","h","l","h","h","m"];
+    document.getElementById("hm").innerHTML = pattern.map(c => `<div class="cell ${c}"></div>`).join("");
+  </script>
+</body>
+</html>

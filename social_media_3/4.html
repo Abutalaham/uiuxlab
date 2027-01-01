@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLINK - Frame 4 Profile</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f4f4f5;
+      --ink: #111827;
+      --muted: #6b7280;
+      --accent: #facc15;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #090d16; display: grid; place-items: center; min-height: 100vh; padding: 24px; }
+    .frame {
+      width: 390px; height: 844px; background: var(--bg); color: var(--ink);
+      border-radius: 36px; overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: 0 24px 60px rgba(0,0,0,.55);
+    }
+    .status { display: flex; justify-content: space-between; padding: 14px 24px 6px; font-size: 13px; font-weight: 700; }
+    .header { display: flex; justify-content: space-between; align-items: center; padding: 8px 20px 14px; }
+    .header h1 { font-size: 26px; font-weight: 900; }
+    .hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 20px 16px; }
+    .avatar {
+      width: 84px; height: 84px; border-radius: 999px; background: var(--accent);
+      display: grid; place-items: center; font-size: 28px; font-weight: 900; margin-bottom: 10px;
+    }
+    .name { font-size: 20px; font-weight: 800; }
+    .handle { font-size: 13px; color: var(--muted); }
+    .bio { font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 0 20px 16px; }
+    .stat { background: var(--surface); border-radius: 16px; padding: 12px; text-align: center; }
+    .stat strong { display: block; font-size: 18px; font-weight: 900; }
+    .stat span { font-size: 11px; color: var(--muted); }
+    .cta-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0 20px 20px; }
+    .btn-dark { background: var(--ink); color: #fff; border: none; border-radius: 14px; padding: 12px; font-weight: 700; font-size: 13px; }
+    .btn-yellow { background: var(--accent); color: var(--ink); border: none; border-radius: 14px; padding: 12px; font-weight: 800; font-size: 13px; }
+    .sec { padding: 0 20px 14px; }
+    .sec h2 { font-size: 15px; font-weight: 800; margin-bottom: 10px; }
+    .my-story { background: #fefce8; border: 1px dashed #eab308; border-radius: 16px; padding: 14px; font-size: 13px; font-weight: 700; }
+    .memories { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .mem { height: 112px; border-radius: 16px; padding: 10px; color: #fff; display: flex; align-items: flex-end; font-size: 12px; font-weight: 700; background: linear-gradient(135deg, #334155, #0f172a); }
+    .mem:last-child { background: linear-gradient(135deg, #d97706, #451a03); }
+    .nav {
+      margin-top: auto; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--border);
+      padding: 12px 8px 24px; text-align: center; font-size: 11px; font-weight: 700; color: var(--muted);
+    }
+    .nav .active { color: var(--ink); background: var(--accent); border-radius: 12px; margin: 0 6px; padding: 4px 0; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-4-blink-profile">
+    <div class="status"><span>9:41</span><span>5G</span></div>
+    <header class="header"><h1>My Profile</h1><span>⚙️</span></header>
+    <div class="hero">
+      <div class="avatar">TR</div>
+      <div class="name">Tanu R K</div>
+      <div class="handle">@tanurk · Bengaluru, India</div>
+      <div class="bio">Golden-hour frames, film grain & streak keepers.</div>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>1,284</strong><span>Blink Score</span></div>
+      <div class="stat"><strong>126</strong><span>Friends</span></div>
+      <div class="stat"><strong>24</strong><span>Best Streak</span></div>
+    </div>
+    <div class="cta-row">
+      <button class="btn-dark">Edit Profile</button>
+      <button class="btn-yellow">Share Profile</button>
+    </div>
+    <div class="sec">
+      <h2>My story</h2>
+      <div class="my-story">+ Add to your day</div>
+    </div>
+    <div class="sec">
+      <h2>Memories</h2>
+      <div class="memories">
+        <div class="mem">Nandi Hills · Oct</div>
+        <div class="mem">Cafe lights · Nov</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <div>Camera</div>
+      <div>Chats</div>
+      <div>Stories</div>
+      <div class="active">Profile</div>
+    </nav>
+  </section>
+</body>
+</html>

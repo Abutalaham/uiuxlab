@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>forme. - Frame 4 Product Details</title>
+  <style>
+    :root {
+      --navy: #142642;
+      --cream: #f6f2ea;
+      --card: #ffffff;
+      --muted: #5a667a;
+      --border: rgba(20,38,66,.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #0c1524; color: var(--navy); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--cream); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 48px; background: var(--card); border-bottom: 1px solid var(--border); }
+    .logo { font-size: 24px; font-weight: 800; }
+    .crumb { padding: 20px 48px 0; font-size: 12px; color: var(--muted); }
+    .pdp { padding: 24px 48px 48px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; }
+    .main-img { height: 420px; border-radius: 22px; background: var(--card); border: 1px solid var(--border); display: grid; place-items: center; font-size: 22px; font-weight: 700; margin-bottom: 14px; }
+    .thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .thumb { height: 84px; border-radius: 14px; background: var(--card); border: 1px solid var(--border); display: grid; place-items: center; font-size: 12px; color: var(--muted); }
+    .panel { background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
+    .panel h1 { font-size: 32px; font-weight: 800; }
+    .price { font-size: 24px; font-weight: 700; }
+    .desc { font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .swatches { display: flex; gap: 10px; }
+    .swatch { width: 32px; height: 32px; border-radius: 999px; border: 2px solid var(--navy); }
+    .actions { display: flex; gap: 12px; margin-top: 6px; }
+    .qty { border: 1px solid var(--border); border-radius: 12px; padding: 12px 18px; font-weight: 700; }
+    .add { flex: 1; background: var(--navy); color: var(--cream); border: none; border-radius: 12px; padding: 14px; font-weight: 700; font-size: 14px; }
+    .meta-box { border-top: 1px solid var(--border); padding-top: 16px; font-size: 13px; color: var(--muted); line-height: 1.6; }
+    .footer { margin-top: auto; padding: 22px 48px; background: var(--navy); color: var(--cream); display: flex; justify-content: space-between; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-4-forme-pdp">
+    <header class="nav">
+      <div class="logo">forme.</div>
+      <span>🛍️ Bag (2)</span>
+    </header>
+    <div class="crumb">Home / Living room / Arc lounge chair</div>
+    <div class="pdp">
+      <div>
+        <div class="main-img">ARC LOUNGE CHAIR · FRONT VIEW</div>
+        <div class="thumbs">
+          <div class="thumb">Front</div>
+          <div class="thumb">Side</div>
+          <div class="thumb">Fabric</div>
+          <div class="thumb">Room</div>
+        </div>
+      </div>
+      <div class="panel">
+        <h1>Arc lounge chair</h1>
+        <div class="price">$542</div>
+        <p class="desc">Steam-bent ash frame paired with deep-cushioned Belgian linen upholstery for relaxed reading corners.</p>
+        <div>
+          <div style="font-size:12px;font-weight:700;margin-bottom:8px;">MATERIAL &amp; FINISH</div>
+          <div class="swatches">
+            <span class="swatch" style="background:#efe8d8;"></span>
+            <span class="swatch" style="background:#142642;border-color:transparent;"></span>
+            <span class="swatch" style="background:#8d7b68;border-color:transparent;"></span>
+          </div>
+        </div>
+        <div class="actions">
+          <div class="qty">− &nbsp; 1 &nbsp; +</div>
+          <button class="add">Add to Bag — $542</button>
+        </div>
+        <div class="meta-box">
+          <strong>Dimensions:</strong> 78 W × 82 D × 74 H cm · Seat height 42 cm<br/>
+          <strong>Care:</strong> Vacuum weekly with soft brush; spot-clean with mild soap.
+        </div>
+      </div>
+    </div>
+    <footer class="footer"><span>forme. Home &amp; Living</span><span>2-year structural warranty</span></footer>
+  </section>
+</body>
+</html>

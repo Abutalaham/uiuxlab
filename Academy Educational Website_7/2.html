@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fieldnotes Academy - Frame 2 About Us</title>
+  <style>
+    :root { --bg: #faf9f5; --ink: #161817; --muted: #5a605d; --dark: #141917; --border: rgba(22,24,23,.12); }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #0d100f; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--bg); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 48px; border-bottom: 1px solid var(--border); }
+    .logo { font-size: 20px; font-weight: 800; }
+    .head { padding: 56px 48px 32px; max-width: 760px; }
+    .head h1 { font-size: 48px; font-weight: 800; line-height: 1.08; margin-bottom: 12px; }
+    .head p { font-size: 17px; color: var(--muted); line-height: 1.6; }
+    .two-col { padding: 0 48px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .panel { background: #fff; border: 1px solid var(--border); border-radius: 22px; padding: 28px; }
+    .panel h2 { font-size: 22px; margin-bottom: 12px; }
+    .panel p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .step { padding: 14px 0; border-bottom: 1px solid var(--border); }
+    .step:last-child { border-bottom: none; }
+    .step strong { display: block; font-size: 15px; margin-bottom: 4px; }
+    .banner { margin: 0 48px 48px; background: var(--dark); color: #fff; border-radius: 24px; padding: 36px 44px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .banner h2 { font-size: 26px; margin-bottom: 6px; }
+    .banner p { color: #cbd5e1; font-size: 14px; }
+    .btn-light { background: #fff; color: var(--dark); border: none; border-radius: 999px; padding: 12px 22px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+    .footer { margin-top: auto; background: var(--dark); color: #e5e7eb; padding: 28px 48px; display: flex; justify-content: space-between; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-2-fieldnotes-about">
+    <header class="nav"><div class="logo">fieldnotes.</div><span style="font-size:14px;color:var(--muted);">About · Programs · Instructors · Pricing</span></header>
+    <div class="head">
+      <h1>A school for the curious.</h1>
+      <p>Practice beats theory alone. Good teachers make space for good questions.</p>
+    </div>
+    <div class="two-col">
+      <div class="panel">
+        <h2>Our approach</h2>
+        <p>Every module pairs concise craft notes with a concrete deliverable. Instead of passive lectures, learners critique drafts, debug edge cases, and document trade-offs.</p>
+      </div>
+      <div class="panel">
+        <h2>How a cohort works</h2>
+        <div class="step"><strong>01 · Start with a brief</strong><p>Scope an experience for a local service or real dataset.</p></div>
+        <div class="step"><strong>02 · Share work in progress</strong><p>Post checkpoints for structured peer and mentor feedback.</p></div>
+        <div class="step"><strong>03 · Leave with something real</strong><p>Publish a case study, prototype, or deployed app.</p></div>
+      </div>
+    </div>
+    <div class="banner">
+      <div>
+        <h2>Learn alongside working practitioners</h2>
+        <p>Small studio ratios keep critiques candid and actionable.</p>
+      </div>
+      <button class="btn-light">Meet the instructors</button>
+    </div>
+    <footer class="footer"><strong>fieldnotes.</strong><span>hello@fieldnotes.academy · © 2027</span></footer>
+  </section>
+</body>
+</html>

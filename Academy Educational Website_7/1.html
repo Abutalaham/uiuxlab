@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fieldnotes Academy - Frame 1 Home</title>
+  <style>
+    :root {
+      --bg: #faf9f5;
+      --ink: #161817;
+      --muted: #5a605d;
+      --dark: #141917;
+      --border: rgba(22,24,23,.12);
+      --design: #e8f1eb;
+      --data: #e9eef8;
+      --code: #f7efe2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #0d100f; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--bg); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 48px; border-bottom: 1px solid var(--border); }
+    .logo { font-size: 20px; font-weight: 800; letter-spacing: -.02em; }
+    .links { display: flex; gap: 24px; font-size: 14px; color: var(--muted); }
+    .btn-dark { background: var(--dark); color: #fff; border: none; border-radius: 999px; padding: 10px 18px; font-size: 13px; font-weight: 600; }
+    .btn-light { background: #fff; color: var(--ink); border: 1px solid var(--border); border-radius: 999px; padding: 10px 18px; font-size: 13px; font-weight: 600; }
+    .hero { padding: 64px 48px 40px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 36px; align-items: center; }
+    .hero h1 { font-size: 56px; line-height: 1.06; font-weight: 800; margin-bottom: 14px; }
+    .hero p { font-size: 17px; color: var(--muted); max-width: 520px; line-height: 1.6; margin-bottom: 24px; }
+    .hero-art { height: 240px; border-radius: 24px; background: linear-gradient(135deg, var(--design), var(--data), var(--code)); border: 1px solid var(--border); display: grid; place-items: center; font-weight: 700; color: var(--muted); }
+    .cards { padding: 12px 48px 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { border-radius: 22px; padding: 28px; border: 1px solid var(--border); }
+    .card.design { background: var(--design); }
+    .card.data { background: var(--data); }
+    .card.code { background: var(--code); }
+    .card h2 { font-size: 22px; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); line-height: 1.5; }
+    .footer { margin-top: auto; background: var(--dark); color: #e5e7eb; padding: 32px 48px; display: flex; justify-content: space-between; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-1-fieldnotes-home">
+    <header class="nav">
+      <div class="logo">fieldnotes.</div>
+      <nav class="links"><span>About</span><span>Programs ▾</span><span>Instructors</span><span>Pricing</span></nav>
+      <button class="btn-dark">View plans</button>
+    </header>
+    <div class="hero">
+      <div>
+        <h1>Good things grow when you make.</h1>
+        <p>Find your next thing through cohort-based studios, real briefs, and direct feedback from practitioners.</p>
+        <div style="display:flex;gap:12px;">
+          <button class="btn-dark">Explore programs</button>
+          <button class="btn-light">See syllabus</button>
+        </div>
+      </div>
+      <div class="hero-art">STUDIO ARTIFACTS · SKETCH + SPEC</div>
+    </div>
+    <section class="cards">
+      <div class="card design"><h2>Design for the real world</h2><p>Systems thinking, typography, and interactive prototyping.</p></div>
+      <div class="card data"><h2>Make data tell a story</h2><p>Exploratory analysis, charts, and decision-ready narratives.</p></div>
+      <div class="card code"><h2>Build for the web</h2><p>Accessible interfaces, APIs, and production shipping.</p></div>
+    </section>
+    <footer class="footer">
+      <div><strong>fieldnotes.</strong> · hello@fieldnotes.academy</div>
+      <div>About · Programs · Instructors · © 2027 Fieldnotes Academy</div>
+    </footer>
+  </section>
+</body>
+</html>

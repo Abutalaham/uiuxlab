@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>forme. - Frame 2 Categories</title>
+  <style>
+    :root {
+      --navy: #142642;
+      --cream: #f6f2ea;
+      --card: #ffffff;
+      --muted: #5a667a;
+      --border: rgba(20,38,66,.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #0c1524; color: var(--navy); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--cream); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 48px; background: var(--card); border-bottom: 1px solid var(--border); }
+    .logo { font-size: 24px; font-weight: 800; }
+    .links { display: flex; gap: 24px; font-size: 14px; }
+    .head { padding: 40px 48px 20px; }
+    .head h1 { font-size: 40px; font-weight: 800; }
+    .head p { color: var(--muted); margin-top: 6px; max-width: 560px; }
+    .grid { padding: 0 48px 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; overflow: hidden; }
+    .img { height: 130px; background: #e6dfd2; display: grid; place-items: center; font-weight: 700; color: var(--navy); }
+    .body { padding: 18px 20px; }
+    .body h2 { font-size: 18px; margin-bottom: 4px; }
+    .body p { font-size: 13px; color: var(--muted); }
+    .banner {
+      margin: 0 48px 36px; padding: 28px 36px; border-radius: 20px; background: var(--navy); color: var(--cream);
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .banner button { background: var(--cream); color: var(--navy); border: none; border-radius: 999px; padding: 11px 22px; font-weight: 700; font-size: 13px; }
+    .footer { margin-top: auto; padding: 24px 48px; background: var(--navy); color: var(--cream); display: flex; justify-content: space-between; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-2-forme-categories">
+    <header class="nav">
+      <div class="logo">forme.</div>
+      <nav class="links"><span>Home</span><strong style="text-decoration:underline;">Categories</strong><span>Living room</span></nav>
+      <span>🛍️ Bag (2)</span>
+    </header>
+    <div class="head">
+      <h1>Shop by Category</h1>
+      <p>Six considered departments designed to work together across rooms.</p>
+    </div>
+    <div class="grid" id="cat-grid"></div>
+    <div class="banner">
+      <div>
+        <strong style="font-size:20px;">Seasonal Room Bundles — Save 15%</strong>
+        <p style="font-size:13px;opacity:.8;margin-top:4px;">Pair seating and lighting for cohesive spaces.</p>
+      </div>
+      <button>Browse Bundles</button>
+    </div>
+    <footer class="footer">
+      <span><strong>forme.</strong> · +1 (800) 555-0194</span>
+      <span>White-glove delivery on all furniture orders</span>
+    </footer>
+  </section>
+  <script>
+    const cats = [
+      ["Living room", "Sofas, lounge chairs & low tables"],
+      ["Lighting", "Table lamps, pendants & sconces"],
+      ["Dining", "Solid oak tables & upholstered chairs"],
+      ["Decor & objects", "Stoneware, trays & bookends"],
+      ["Textiles", "Throws, cushions & wool rugs"],
+      ["Storage", "Credenzas, shelving & cabinets"]
+    ];
+    document.getElementById("cat-grid").innerHTML = cats.map(([t, d]) => `
+      <article class="card"><div class="img">${t.toUpperCase()}</div><div class="body"><h2>${t}</h2><p>${d}</p></div></article>
+    `).join("");
+  </script>
+</body>
+</html>

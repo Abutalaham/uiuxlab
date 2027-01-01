@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fieldnotes Academy - Frame 4 Instructors</title>
+  <style>
+    :root { --bg: #faf9f5; --ink: #161817; --muted: #5a605d; --dark: #141917; --border: rgba(22,24,23,.12); }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #0d100f; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--bg); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 48px; border-bottom: 1px solid var(--border); }
+    .logo { font-size: 20px; font-weight: 800; }
+    .head { padding: 48px 48px 24px; }
+    .head h1 { font-size: 46px; font-weight: 800; }
+    .head p { color: var(--muted); margin-top: 8px; max-width: 560px; }
+    .grid { padding: 0 48px 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 10px; }
+    .num { font-size: 13px; font-weight: 800; color: var(--muted); letter-spacing: .12em; }
+    .card h2 { font-size: 24px; }
+    .role { font-size: 13px; font-weight: 700; color: #2b4c3f; }
+    .card p { font-size: 14px; color: var(--muted); line-height: 1.55; }
+    .banner { margin: 0 48px 44px; background: var(--dark); color: #fff; border-radius: 22px; padding: 30px 40px; display: flex; justify-content: space-between; align-items: center; }
+    .btn-light { background: #fff; color: var(--dark); border: none; border-radius: 999px; padding: 12px 22px; font-weight: 700; font-size: 13px; }
+    .footer { margin-top: auto; background: var(--dark); color: #e5e7eb; padding: 28px 48px; display: flex; justify-content: space-between; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-4-fieldnotes-instructors">
+    <header class="nav"><div class="logo">fieldnotes.</div><span style="font-size:14px;color:var(--muted);">About · Programs · Instructors · Pricing</span></header>
+    <div class="head">
+      <h1>Meet your instructors.</h1>
+      <p>Faculty who mentor cohorts on architecture, storytelling, and craft.</p>
+    </div>
+    <div class="grid">
+      <article class="card"><div class="num">01</div><h2>James Bond</h2><div class="role">Systems &amp; Field Operations</div><p>Focus: resilient workflows, risk checklists, and high-stakes execution.</p></article>
+      <article class="card"><div class="num">02</div><h2>Harry Potter</h2><div class="role">Narrative &amp; Interactive Craft</div><p>Focus: worldbuilding, information hierarchy, and guided discovery.</p></article>
+      <article class="card"><div class="num">03</div><h2>Lena Morales</h2><div class="role">Design Systems &amp; Frontend</div><p>Focus: accessible components, typography scales, and shipping discipline.</p></article>
+    </div>
+    <div class="banner">
+      <div><strong style="font-size:20px;">Bring questions to weekly office hours.</strong><p style="font-size:13px;color:#cbd5e1;margin-top:4px;">Live portfolio reviews every Thursday.</p></div>
+      <button class="btn-light">Browse programs</button>
+    </div>
+    <footer class="footer"><strong>fieldnotes.</strong><span>hello@fieldnotes.academy · © 2027</span></footer>
+  </section>
+</body>
+</html>

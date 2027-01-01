@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TURK Portfolio - Frame 2 Work</title>
+  <style>
+    :root {
+      --bg: #0b0d12; --surface: #131722; --ink: #f8fafc; --muted: #94a3b8;
+      --accent: #f97316; --border: rgba(255,255,255,.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #050608; color: var(--ink); }
+    .frame { width: 1280px; min-height: 820px; margin: 24px auto; background: var(--bg); border: 1px solid var(--border); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 24px 48px; border-bottom: 1px solid var(--border); }
+    .logo { font-size: 22px; font-weight: 900; letter-spacing: .12em; }
+    .links { display: flex; gap: 28px; font-size: 14px; color: var(--muted); }
+    .links .active { color: var(--ink); font-weight: 700; }
+    .head { padding: 48px 48px 24px; display: flex; justify-content: space-between; align-items: flex-end; }
+    .head h1 { font-size: 46px; font-weight: 900; }
+    .filters { display: flex; gap: 8px; }
+    .chip { padding: 8px 16px; border-radius: 999px; font-size: 13px; background: var(--surface); color: var(--muted); border: 1px solid var(--border); }
+    .chip.active { background: var(--accent); color: #fff; border-color: transparent; font-weight: 700; }
+    .grid { padding: 0 48px 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .proj { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; }
+    .thumb { height: 200px; background: linear-gradient(135deg, #1e293b, #312e81); display: grid; place-items: center; font-weight: 800; letter-spacing: .08em; color: #e2e8f0; }
+    .proj:nth-child(2) .thumb { background: linear-gradient(135deg, #7c2d12, #1e293b); }
+    .proj:nth-child(3) .thumb { background: linear-gradient(135deg, #065f46, #0f172a); }
+    .body { padding: 20px; }
+    .cat { font-size: 11px; color: var(--accent); font-weight: 800; text-transform: uppercase; letter-spacing: .1em; }
+    .body h2 { font-size: 20px; margin: 6px 0; }
+    .body p { font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .footer { margin-top: auto; padding: 24px 48px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-2-turk-work">
+    <header class="nav">
+      <div class="logo">TURK</div>
+      <nav class="links"><span>About</span><span class="active">Work</span><span>Blog</span><span>Contact</span></nav>
+    </header>
+    <div class="head">
+      <h1>Work that moves the needle.</h1>
+      <div class="filters">
+        <span class="chip active">All</span>
+        <span class="chip">Web</span>
+        <span class="chip">Mobile</span>
+        <span class="chip">Branding</span>
+      </div>
+    </div>
+    <div class="grid">
+      <article class="proj"><div class="thumb">PULSE ADMIN</div><div class="body"><span class="cat">Web</span><h2>Pulse Admin</h2><p>Analytics workspace and modular component kit for operations teams.</p></div></article>
+      <article class="proj"><div class="thumb">NOMAD PAY</div><div class="body"><span class="cat">Mobile</span><h2>Nomad Pay</h2><p>Multi-currency card management redesigned for clarity and speed.</p></div></article>
+      <article class="proj"><div class="thumb">KINFOLK STUDIO</div><div class="body"><span class="cat">Branding</span><h2>Kinfolk Studio</h2><p>Editorial identity system, type hierarchy, and packaging guidelines.</p></div></article>
+    </div>
+    <footer class="footer">
+      <span>© 2027 TURK Studio</span>
+      <span>LinkedIn · Dribbble · Behance · Instagram</span>
+    </footer>
+  </section>
+</body>
+</html>

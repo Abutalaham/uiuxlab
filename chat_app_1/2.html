@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frame 2 - Individual Chat Screen</title>
+  <style>
+    :root {
+      --bg: #efeae2;
+      --surface: #ffffff;
+      --sent: #dcfce7;
+      --ink: #0f172a;
+      --muted: #64748b;
+      --accent: #16a34a;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #0b1120; display: grid; place-items: center; min-height: 100vh; padding: 24px; }
+    .frame {
+      width: 390px; height: 844px; background: var(--bg); color: var(--ink);
+      border-radius: 36px; overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: 0 24px 60px rgba(0,0,0,.45);
+    }
+    .topbar {
+      background: var(--surface); padding: 14px 16px; display: flex; align-items: center;
+      justify-content: space-between; border-bottom: 1px solid var(--border);
+    }
+    .peer { display: flex; align-items: center; gap: 10px; }
+    .avatar { width: 40px; height: 40px; border-radius: 999px; background: #bbf7d0; display: grid; place-items: center; font-weight: 700; }
+    .name { font-size: 15px; font-weight: 700; }
+    .status { font-size: 12px; color: var(--accent); font-weight: 600; }
+    .actions { display: flex; gap: 12px; font-size: 18px; }
+    .thread { flex: 1; padding: 14px; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; }
+    .pill {
+      align-self: center; background: rgba(255,255,255,.88); color: var(--muted);
+      font-size: 11px; padding: 5px 12px; border-radius: 999px; text-align: center;
+    }
+    .bubble { max-width: 78%; padding: 10px 12px; border-radius: 14px; font-size: 14px; line-height: 1.4; }
+    .in { background: var(--surface); align-self: flex-start; border-top-left-radius: 4px; }
+    .out { background: var(--sent); align-self: flex-end; border-top-right-radius: 4px; }
+    .ts { display: block; font-size: 10px; color: var(--muted); text-align: right; margin-top: 4px; }
+    .loc-card {
+      background: var(--surface); border-radius: 14px; padding: 12px; max-width: 84%;
+      border: 1px solid var(--border); box-shadow: 0 4px 12px rgba(15,23,42,.06);
+    }
+    .loc-map {
+      height: 84px; border-radius: 10px; margin-bottom: 8px;
+      background: linear-gradient(135deg, #d1fae5, #a7f3d0); display: grid; place-items: center;
+      font-weight: 700; color: #065f46; font-size: 13px;
+    }
+    .loc-title { font-weight: 700; font-size: 14px; }
+    .loc-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .composer {
+      background: var(--surface); padding: 10px 12px 24px; display: flex; align-items: center; gap: 8px;
+      border-top: 1px solid var(--border);
+    }
+    .input-box {
+      flex: 1; background: #f1f5f9; border-radius: 999px; padding: 10px 14px;
+      display: flex; justify-content: space-between; font-size: 14px; color: var(--muted);
+    }
+    .mic {
+      width: 40px; height: 40px; border-radius: 999px; background: var(--accent); color: #fff;
+      display: grid; place-items: center; font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-2-individual-chat">
+    <header class="topbar">
+      <div class="peer">
+        <span>←</span>
+        <div class="avatar">NM</div>
+        <div>
+          <div class="name">Nimmi !!</div>
+          <div class="status">Online</div>
+        </div>
+      </div>
+      <div class="actions"><span>📹</span><span>📞</span></div>
+    </header>
+    <div class="thread">
+      <div class="pill">🔒 Messages are end-to-end encrypted</div>
+      <div class="pill">Today</div>
+      <div class="bubble in">Hey! Are we still on for Saturday?<span class="ts">10:14</span></div>
+      <div class="bubble out">Absolutely. Coffee and a long-overdue catch-up?<span class="ts">10:16</span></div>
+      <div class="loc-card">
+        <div class="loc-map">📍 Daylight Café Pin</div>
+        <div class="loc-title">Daylight Café</div>
+        <div class="loc-sub">24 Olive Street · 1.2 km away · Open until 18:00</div>
+      </div>
+      <div class="bubble in">Works for me. Grab us a table by the window!<span class="ts">10:20</span></div>
+    </div>
+    <footer class="composer">
+      <div class="input-box"><span>Message Nimmi !!</span><span>📎 😊</span></div>
+      <div class="mic">🎤</div>
+    </footer>
+  </section>
+</body>
+</html>

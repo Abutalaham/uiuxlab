@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TURK Portfolio - Frame 4 Contact</title>
+  <style>
+    :root {
+      --bg: #0b0d12; --surface: #131722; --ink: #f8fafc; --muted: #94a3b8;
+      --accent: #f97316; --border: rgba(255,255,255,.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, sans-serif; }
+    body { background: #050608; color: var(--ink); }
+    .frame {
+      width: 1280px; min-height: 820px; margin: 24px auto; border: 1px solid var(--border);
+      background: radial-gradient(circle at 80% 75%, rgba(249,115,22,.2), transparent 42%), var(--bg);
+      display: flex; flex-direction: column;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 24px 48px; border-bottom: 1px solid var(--border); }
+    .logo { font-size: 22px; font-weight: 900; letter-spacing: .12em; }
+    .links { display: flex; gap: 28px; font-size: 14px; color: var(--muted); }
+    .links .active { color: var(--ink); font-weight: 700; }
+    .main { padding: 56px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .left h1 { font-size: 52px; line-height: 1.05; font-weight: 900; margin-bottom: 18px; }
+    .info { margin-top: 28px; display: flex; flex-direction: column; gap: 14px; font-size: 15px; color: var(--muted); }
+    .info strong { color: var(--ink); display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 2px; }
+    .form { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
+    .field label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 6px; font-weight: 600; }
+    .field input, .field select, .field textarea {
+      width: 100%; background: var(--bg); border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px 14px; color: var(--ink); font-size: 14px; outline: none;
+    }
+    .send { background: var(--accent); color: #fff; border: none; border-radius: 12px; padding: 14px; font-size: 15px; font-weight: 800; cursor: pointer; }
+    .footer { margin-top: auto; padding: 24px 48px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <section class="frame" data-layer="frame-4-turk-contact">
+    <header class="nav">
+      <div class="logo">TURK</div>
+      <nav class="links"><span>About</span><span>Work</span><span>Blog</span><span class="active">Contact</span></nav>
+    </header>
+    <div class="main">
+      <div class="left">
+        <h1>Let's make something unforgettable.</h1>
+        <p style="color:var(--muted);line-height:1.6;">Tell me about your product timeline, design system goals, or upcoming launch.</p>
+        <div class="info">
+          <div><strong>Email</strong>hello@turk.design</div>
+          <div><strong>Location</strong>Bengaluru, India · Remote Worldwide</div>
+          <div><strong>Availability</strong>Booking Q1–Q2 2027 engagements</div>
+        </div>
+      </div>
+      <form class="form">
+        <div class="field"><label>Name</label><input type="text" placeholder="Your name" /></div>
+        <div class="field"><label>Email</label><input type="email" placeholder="you@company.com" /></div>
+        <div class="field"><label>Project type</label><select><option>Product UI/UX</option><option>Design System</option><option>Brand &amp; Web</option></select></div>
+        <div class="field"><label>Message</label><textarea rows="4" placeholder="Share a brief overview..."></textarea></div>
+        <button class="send" type="button">Send a message</button>
+      </form>
+    </div>
+    <footer class="footer">
+      <span>© 2027 TURK Studio</span>
+      <span>LinkedIn · Dribbble · Behance · Instagram</span>
+    </footer>
+  </section>
+</body>
+</html>
